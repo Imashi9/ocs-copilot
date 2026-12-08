@@ -1,0 +1,1535 @@
+{
+  "tariffs": {
+    "lite": {
+      "name": "lite",
+      "monthly_fee": 9.0,
+      "data_allowance_mb": 2000,
+      "voice_allowance_min": 50,
+      "sms_allowance": 20,
+      "data_rate": 0.003,
+      "voice_rate": 0.06,
+      "sms_rate": 0.1,
+      "roam_data_rate": 0.015,
+      "roam_voice_rate": 0.25,
+      "roam_sms_rate": 0.2
+    },
+    "basic": {
+      "name": "basic",
+      "monthly_fee": 15.0,
+      "data_allowance_mb": 5000,
+      "voice_allowance_min": 100,
+      "sms_allowance": 50,
+      "data_rate": 0.002,
+      "voice_rate": 0.05,
+      "sms_rate": 0.08,
+      "roam_data_rate": 0.01,
+      "roam_voice_rate": 0.2,
+      "roam_sms_rate": 0.15
+    },
+    "plus": {
+      "name": "plus",
+      "monthly_fee": 25.0,
+      "data_allowance_mb": 15000,
+      "voice_allowance_min": 300,
+      "sms_allowance": 100,
+      "data_rate": 0.0015,
+      "voice_rate": 0.04,
+      "sms_rate": 0.06,
+      "roam_data_rate": 0.008,
+      "roam_voice_rate": 0.15,
+      "roam_sms_rate": 0.12
+    }
+  },
+  "subscribers": [
+    {
+      "subscriber_id": "S001",
+      "name": "Subscriber 1",
+      "tariff": "plus",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 8,
+          "kind": "sms",
+          "amount": 1,
+          "roaming": false
+        },
+        {
+          "record_id": 6,
+          "kind": "voice",
+          "amount": 40,
+          "roaming": false
+        },
+        {
+          "record_id": 1,
+          "kind": "data",
+          "amount": 839,
+          "roaming": false
+        },
+        {
+          "record_id": 3,
+          "kind": "data",
+          "amount": 490,
+          "roaming": false
+        },
+        {
+          "record_id": 5,
+          "kind": "voice",
+          "amount": 302,
+          "roaming": false
+        },
+        {
+          "record_id": 10,
+          "kind": "data",
+          "amount": 308,
+          "roaming": true
+        },
+        {
+          "record_id": 2,
+          "kind": "data",
+          "amount": 4704,
+          "roaming": false
+        },
+        {
+          "record_id": 7,
+          "kind": "sms",
+          "amount": 3,
+          "roaming": false
+        },
+        {
+          "record_id": 9,
+          "kind": "sms",
+          "amount": 60,
+          "roaming": false
+        },
+        {
+          "record_id": 4,
+          "kind": "data",
+          "amount": 1636,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 29.14,
+      "balance": 20.94
+    },
+    {
+      "subscriber_id": "S002",
+      "name": "Subscriber 2",
+      "tariff": "basic",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 18,
+          "kind": "sms",
+          "amount": 22,
+          "roaming": false
+        },
+        {
+          "record_id": 13,
+          "kind": "data",
+          "amount": 1177,
+          "roaming": false
+        },
+        {
+          "record_id": 14,
+          "kind": "data",
+          "amount": 1833,
+          "roaming": false
+        },
+        {
+          "record_id": 17,
+          "kind": "sms",
+          "amount": 16,
+          "roaming": false
+        },
+        {
+          "record_id": 15,
+          "kind": "voice",
+          "amount": 22,
+          "roaming": false
+        },
+        {
+          "record_id": 12,
+          "kind": "data",
+          "amount": 379,
+          "roaming": false
+        },
+        {
+          "record_id": 16,
+          "kind": "voice",
+          "amount": 39,
+          "roaming": false
+        },
+        {
+          "record_id": 19,
+          "kind": "sms",
+          "amount": 20,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 15.64,
+      "balance": 24.88
+    },
+    {
+      "subscriber_id": "S003",
+      "name": "Subscriber 3",
+      "tariff": "plus",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 25,
+          "kind": "voice",
+          "amount": 39,
+          "roaming": false
+        },
+        {
+          "record_id": 21,
+          "kind": "data",
+          "amount": 1501,
+          "roaming": false
+        },
+        {
+          "record_id": 24,
+          "kind": "voice",
+          "amount": 20,
+          "roaming": false
+        },
+        {
+          "record_id": 29,
+          "kind": "sms",
+          "amount": 35,
+          "roaming": false
+        },
+        {
+          "record_id": 22,
+          "kind": "data",
+          "amount": 5966,
+          "roaming": false
+        },
+        {
+          "record_id": 27,
+          "kind": "voice",
+          "amount": 10,
+          "roaming": false
+        },
+        {
+          "record_id": 28,
+          "kind": "sms",
+          "amount": 24,
+          "roaming": false
+        },
+        {
+          "record_id": 23,
+          "kind": "data",
+          "amount": 11814,
+          "roaming": false
+        },
+        {
+          "record_id": 26,
+          "kind": "voice",
+          "amount": 159,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 31.42,
+      "balance": 18.27
+    },
+    {
+      "subscriber_id": "S004",
+      "name": "Subscriber 4",
+      "tariff": "lite",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 31,
+          "kind": "data",
+          "amount": 449,
+          "roaming": false
+        },
+        {
+          "record_id": 36,
+          "kind": "voice",
+          "amount": 2,
+          "roaming": false
+        },
+        {
+          "record_id": 34,
+          "kind": "data",
+          "amount": 99,
+          "roaming": false
+        },
+        {
+          "record_id": 39,
+          "kind": "voice",
+          "amount": 18,
+          "roaming": false
+        },
+        {
+          "record_id": 40,
+          "kind": "sms",
+          "amount": 8,
+          "roaming": false
+        },
+        {
+          "record_id": 43,
+          "kind": "sms",
+          "amount": 6,
+          "roaming": true
+        },
+        {
+          "record_id": 32,
+          "kind": "data",
+          "amount": 691,
+          "roaming": false
+        },
+        {
+          "record_id": 35,
+          "kind": "data",
+          "amount": 459,
+          "roaming": false
+        },
+        {
+          "record_id": 33,
+          "kind": "data",
+          "amount": 170,
+          "roaming": false
+        },
+        {
+          "record_id": 42,
+          "kind": "sms",
+          "amount": 5,
+          "roaming": false
+        },
+        {
+          "record_id": 37,
+          "kind": "voice",
+          "amount": 1,
+          "roaming": false
+        },
+        {
+          "record_id": 38,
+          "kind": "voice",
+          "amount": 11,
+          "roaming": false
+        },
+        {
+          "record_id": 41,
+          "kind": "sms",
+          "amount": 4,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 10.2,
+      "balance": 26.93
+    },
+    {
+      "subscriber_id": "S005",
+      "name": "Subscriber 5",
+      "tariff": "basic",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 54,
+          "kind": "sms",
+          "amount": 2,
+          "roaming": false
+        },
+        {
+          "record_id": 46,
+          "kind": "data",
+          "amount": 180,
+          "roaming": false
+        },
+        {
+          "record_id": 48,
+          "kind": "data",
+          "amount": 2646,
+          "roaming": false
+        },
+        {
+          "record_id": 47,
+          "kind": "data",
+          "amount": 77,
+          "roaming": false
+        },
+        {
+          "record_id": 56,
+          "kind": "sms",
+          "amount": 14,
+          "roaming": false
+        },
+        {
+          "record_id": 51,
+          "kind": "voice",
+          "amount": 40,
+          "roaming": false
+        },
+        {
+          "record_id": 50,
+          "kind": "data",
+          "amount": 282,
+          "roaming": false
+        },
+        {
+          "record_id": 45,
+          "kind": "data",
+          "amount": 192,
+          "roaming": false
+        },
+        {
+          "record_id": 55,
+          "kind": "sms",
+          "amount": 10,
+          "roaming": false
+        },
+        {
+          "record_id": 49,
+          "kind": "data",
+          "amount": 432,
+          "roaming": false
+        },
+        {
+          "record_id": 53,
+          "kind": "voice",
+          "amount": 31,
+          "roaming": false
+        },
+        {
+          "record_id": 52,
+          "kind": "voice",
+          "amount": 68,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 16.95,
+      "balance": 3.35
+    },
+    {
+      "subscriber_id": "S006",
+      "name": "Subscriber 6",
+      "tariff": "basic",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 63,
+          "kind": "voice",
+          "amount": 32,
+          "roaming": false
+        },
+        {
+          "record_id": 59,
+          "kind": "data",
+          "amount": 296,
+          "roaming": false
+        },
+        {
+          "record_id": 64,
+          "kind": "voice",
+          "amount": 6,
+          "roaming": false
+        },
+        {
+          "record_id": 65,
+          "kind": "voice",
+          "amount": 2,
+          "roaming": false
+        },
+        {
+          "record_id": 61,
+          "kind": "data",
+          "amount": 29,
+          "roaming": false
+        },
+        {
+          "record_id": 67,
+          "kind": "sms",
+          "amount": 47,
+          "roaming": false
+        },
+        {
+          "record_id": 62,
+          "kind": "data",
+          "amount": 711,
+          "roaming": false
+        },
+        {
+          "record_id": 58,
+          "kind": "data",
+          "amount": 435,
+          "roaming": false
+        },
+        {
+          "record_id": 66,
+          "kind": "sms",
+          "amount": 9,
+          "roaming": false
+        },
+        {
+          "record_id": 60,
+          "kind": "data",
+          "amount": 1319,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 15.48,
+      "balance": 26.36
+    },
+    {
+      "subscriber_id": "S007",
+      "name": "Subscriber 7",
+      "tariff": "basic",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 69,
+          "kind": "data",
+          "amount": 350,
+          "roaming": false
+        },
+        {
+          "record_id": 73,
+          "kind": "voice",
+          "amount": 8,
+          "roaming": false
+        },
+        {
+          "record_id": 70,
+          "kind": "data",
+          "amount": 2647,
+          "roaming": false
+        },
+        {
+          "record_id": 79,
+          "kind": "sms",
+          "amount": 15,
+          "roaming": false
+        },
+        {
+          "record_id": 76,
+          "kind": "sms",
+          "amount": 10,
+          "roaming": false
+        },
+        {
+          "record_id": 71,
+          "kind": "data",
+          "amount": 200,
+          "roaming": false
+        },
+        {
+          "record_id": 74,
+          "kind": "voice",
+          "amount": 44,
+          "roaming": false
+        },
+        {
+          "record_id": 78,
+          "kind": "sms",
+          "amount": 17,
+          "roaming": false
+        },
+        {
+          "record_id": 77,
+          "kind": "sms",
+          "amount": 6,
+          "roaming": false
+        },
+        {
+          "record_id": 72,
+          "kind": "voice",
+          "amount": 8,
+          "roaming": false
+        },
+        {
+          "record_id": 75,
+          "kind": "voice",
+          "amount": 4,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 15.0,
+      "balance": 3.63
+    },
+    {
+      "subscriber_id": "S008",
+      "name": "Subscriber 8",
+      "tariff": "lite",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 86,
+          "kind": "voice",
+          "amount": 14,
+          "roaming": false
+        },
+        {
+          "record_id": 87,
+          "kind": "sms",
+          "amount": 1,
+          "roaming": false
+        },
+        {
+          "record_id": 81,
+          "kind": "data",
+          "amount": 7,
+          "roaming": false
+        },
+        {
+          "record_id": 84,
+          "kind": "data",
+          "amount": 204,
+          "roaming": false
+        },
+        {
+          "record_id": 83,
+          "kind": "data",
+          "amount": 652,
+          "roaming": false
+        },
+        {
+          "record_id": 88,
+          "kind": "sms",
+          "amount": 18,
+          "roaming": false
+        },
+        {
+          "record_id": 85,
+          "kind": "voice",
+          "amount": 7,
+          "roaming": false
+        },
+        {
+          "record_id": 82,
+          "kind": "data",
+          "amount": 65,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 9.0,
+      "balance": 21.7
+    },
+    {
+      "subscriber_id": "S009",
+      "name": "Subscriber 9",
+      "tariff": "plus",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 92,
+          "kind": "data",
+          "amount": 1531,
+          "roaming": false
+        },
+        {
+          "record_id": 102,
+          "kind": "sms",
+          "amount": 3,
+          "roaming": false
+        },
+        {
+          "record_id": 100,
+          "kind": "sms",
+          "amount": 6,
+          "roaming": false
+        },
+        {
+          "record_id": 101,
+          "kind": "sms",
+          "amount": 77,
+          "roaming": false
+        },
+        {
+          "record_id": 97,
+          "kind": "voice",
+          "amount": 3,
+          "roaming": false
+        },
+        {
+          "record_id": 94,
+          "kind": "data",
+          "amount": 3734,
+          "roaming": false
+        },
+        {
+          "record_id": 99,
+          "kind": "voice",
+          "amount": 73,
+          "roaming": false
+        },
+        {
+          "record_id": 98,
+          "kind": "voice",
+          "amount": 11,
+          "roaming": false
+        },
+        {
+          "record_id": 93,
+          "kind": "data",
+          "amount": 3943,
+          "roaming": false
+        },
+        {
+          "record_id": 103,
+          "kind": "sms",
+          "amount": 1,
+          "roaming": false
+        },
+        {
+          "record_id": 95,
+          "kind": "data",
+          "amount": 3847,
+          "roaming": false
+        },
+        {
+          "record_id": 96,
+          "kind": "voice",
+          "amount": 105,
+          "roaming": false
+        },
+        {
+          "record_id": 90,
+          "kind": "data",
+          "amount": 1545,
+          "roaming": false
+        },
+        {
+          "record_id": 91,
+          "kind": "data",
+          "amount": 43,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 25.0,
+      "balance": 8.36
+    },
+    {
+      "subscriber_id": "S010",
+      "name": "Subscriber 10",
+      "tariff": "lite",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 107,
+          "kind": "data",
+          "amount": 334,
+          "roaming": false
+        },
+        {
+          "record_id": 110,
+          "kind": "sms",
+          "amount": 5,
+          "roaming": false
+        },
+        {
+          "record_id": 109,
+          "kind": "voice",
+          "amount": 21,
+          "roaming": false
+        },
+        {
+          "record_id": 105,
+          "kind": "data",
+          "amount": 207,
+          "roaming": false
+        },
+        {
+          "record_id": 111,
+          "kind": "sms",
+          "amount": 19,
+          "roaming": false
+        },
+        {
+          "record_id": 106,
+          "kind": "data",
+          "amount": 2007,
+          "roaming": false
+        },
+        {
+          "record_id": 108,
+          "kind": "voice",
+          "amount": 2,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 11.04,
+      "balance": 0.06
+    },
+    {
+      "subscriber_id": "S011",
+      "name": "Subscriber 11",
+      "tariff": "basic",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 123,
+          "kind": "voice",
+          "amount": 81,
+          "roaming": false
+        },
+        {
+          "record_id": 116,
+          "kind": "data",
+          "amount": 139,
+          "roaming": false
+        },
+        {
+          "record_id": 115,
+          "kind": "data",
+          "amount": 142,
+          "roaming": false
+        },
+        {
+          "record_id": 121,
+          "kind": "voice",
+          "amount": 3,
+          "roaming": false
+        },
+        {
+          "record_id": 114,
+          "kind": "data",
+          "amount": 435,
+          "roaming": false
+        },
+        {
+          "record_id": 119,
+          "kind": "voice",
+          "amount": 19,
+          "roaming": false
+        },
+        {
+          "record_id": 117,
+          "kind": "data",
+          "amount": 216,
+          "roaming": false
+        },
+        {
+          "record_id": 120,
+          "kind": "voice",
+          "amount": 5,
+          "roaming": false
+        },
+        {
+          "record_id": 122,
+          "kind": "voice",
+          "amount": 10,
+          "roaming": false
+        },
+        {
+          "record_id": 125,
+          "kind": "sms",
+          "amount": 5,
+          "roaming": false
+        },
+        {
+          "record_id": 118,
+          "kind": "data",
+          "amount": 118,
+          "roaming": false
+        },
+        {
+          "record_id": 124,
+          "kind": "sms",
+          "amount": 37,
+          "roaming": false
+        },
+        {
+          "record_id": 113,
+          "kind": "data",
+          "amount": 2276,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 15.9,
+      "balance": 25.54
+    },
+    {
+      "subscriber_id": "S012",
+      "name": "Subscriber 12",
+      "tariff": "lite",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 127,
+          "kind": "data",
+          "amount": 1823,
+          "roaming": false
+        },
+        {
+          "record_id": 135,
+          "kind": "sms",
+          "amount": 8,
+          "roaming": true
+        },
+        {
+          "record_id": 134,
+          "kind": "sms",
+          "amount": 3,
+          "roaming": false
+        },
+        {
+          "record_id": 128,
+          "kind": "data",
+          "amount": 105,
+          "roaming": false
+        },
+        {
+          "record_id": 129,
+          "kind": "data",
+          "amount": 62,
+          "roaming": false
+        },
+        {
+          "record_id": 133,
+          "kind": "sms",
+          "amount": 9,
+          "roaming": false
+        },
+        {
+          "record_id": 132,
+          "kind": "voice",
+          "amount": 15,
+          "roaming": false
+        },
+        {
+          "record_id": 130,
+          "kind": "voice",
+          "amount": 37,
+          "roaming": false
+        },
+        {
+          "record_id": 131,
+          "kind": "voice",
+          "amount": 1,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 10.78,
+      "balance": 3.93
+    },
+    {
+      "subscriber_id": "S013",
+      "name": "Subscriber 13",
+      "tariff": "plus",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 140,
+          "kind": "voice",
+          "amount": 18,
+          "roaming": false
+        },
+        {
+          "record_id": 138,
+          "kind": "data",
+          "amount": 7356,
+          "roaming": false
+        },
+        {
+          "record_id": 142,
+          "kind": "sms",
+          "amount": 27,
+          "roaming": false
+        },
+        {
+          "record_id": 137,
+          "kind": "data",
+          "amount": 152,
+          "roaming": false
+        },
+        {
+          "record_id": 145,
+          "kind": "sms",
+          "amount": 51,
+          "roaming": false
+        },
+        {
+          "record_id": 146,
+          "kind": "voice",
+          "amount": 20,
+          "roaming": true
+        },
+        {
+          "record_id": 143,
+          "kind": "sms",
+          "amount": 6,
+          "roaming": false
+        },
+        {
+          "record_id": 144,
+          "kind": "sms",
+          "amount": 31,
+          "roaming": false
+        },
+        {
+          "record_id": 139,
+          "kind": "data",
+          "amount": 2991,
+          "roaming": false
+        },
+        {
+          "record_id": 141,
+          "kind": "voice",
+          "amount": 196,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 28.9,
+      "balance": 27.95
+    },
+    {
+      "subscriber_id": "S014",
+      "name": "Subscriber 14",
+      "tariff": "lite",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 154,
+          "kind": "voice",
+          "amount": 7,
+          "roaming": false
+        },
+        {
+          "record_id": 157,
+          "kind": "sms",
+          "amount": 5,
+          "roaming": false
+        },
+        {
+          "record_id": 149,
+          "kind": "data",
+          "amount": 1630,
+          "roaming": false
+        },
+        {
+          "record_id": 151,
+          "kind": "voice",
+          "amount": 6,
+          "roaming": false
+        },
+        {
+          "record_id": 153,
+          "kind": "voice",
+          "amount": 10,
+          "roaming": false
+        },
+        {
+          "record_id": 148,
+          "kind": "data",
+          "amount": 636,
+          "roaming": false
+        },
+        {
+          "record_id": 150,
+          "kind": "data",
+          "amount": 411,
+          "roaming": false
+        },
+        {
+          "record_id": 155,
+          "kind": "sms",
+          "amount": 3,
+          "roaming": false
+        },
+        {
+          "record_id": 156,
+          "kind": "sms",
+          "amount": 2,
+          "roaming": false
+        },
+        {
+          "record_id": 152,
+          "kind": "voice",
+          "amount": 3,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 11.03,
+      "balance": 0.11
+    },
+    {
+      "subscriber_id": "S015",
+      "name": "Subscriber 15",
+      "tariff": "lite",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 169,
+          "kind": "sms",
+          "amount": 9,
+          "roaming": false
+        },
+        {
+          "record_id": 165,
+          "kind": "voice",
+          "amount": 8,
+          "roaming": false
+        },
+        {
+          "record_id": 170,
+          "kind": "sms",
+          "amount": 13,
+          "roaming": false
+        },
+        {
+          "record_id": 166,
+          "kind": "voice",
+          "amount": 1,
+          "roaming": false
+        },
+        {
+          "record_id": 167,
+          "kind": "voice",
+          "amount": 18,
+          "roaming": false
+        },
+        {
+          "record_id": 163,
+          "kind": "data",
+          "amount": 152,
+          "roaming": false
+        },
+        {
+          "record_id": 161,
+          "kind": "data",
+          "amount": 161,
+          "roaming": false
+        },
+        {
+          "record_id": 160,
+          "kind": "data",
+          "amount": 108,
+          "roaming": false
+        },
+        {
+          "record_id": 168,
+          "kind": "voice",
+          "amount": 6,
+          "roaming": false
+        },
+        {
+          "record_id": 162,
+          "kind": "data",
+          "amount": 150,
+          "roaming": false
+        },
+        {
+          "record_id": 164,
+          "kind": "data",
+          "amount": 1464,
+          "roaming": false
+        },
+        {
+          "record_id": 159,
+          "kind": "data",
+          "amount": 39,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 9.42,
+      "balance": 29.29
+    },
+    {
+      "subscriber_id": "S016",
+      "name": "Subscriber 16",
+      "tariff": "lite",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 176,
+          "kind": "data",
+          "amount": 876,
+          "roaming": false
+        },
+        {
+          "record_id": 179,
+          "kind": "sms",
+          "amount": 15,
+          "roaming": false
+        },
+        {
+          "record_id": 178,
+          "kind": "voice",
+          "amount": 9,
+          "roaming": false
+        },
+        {
+          "record_id": 174,
+          "kind": "data",
+          "amount": 76,
+          "roaming": false
+        },
+        {
+          "record_id": 180,
+          "kind": "sms",
+          "amount": 7,
+          "roaming": false
+        },
+        {
+          "record_id": 173,
+          "kind": "data",
+          "amount": 364,
+          "roaming": false
+        },
+        {
+          "record_id": 177,
+          "kind": "voice",
+          "amount": 12,
+          "roaming": false
+        },
+        {
+          "record_id": 172,
+          "kind": "data",
+          "amount": 652,
+          "roaming": false
+        },
+        {
+          "record_id": 181,
+          "kind": "voice",
+          "amount": 24,
+          "roaming": true
+        },
+        {
+          "record_id": 175,
+          "kind": "data",
+          "amount": 594,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 16.89,
+      "balance": 29.01
+    },
+    {
+      "subscriber_id": "S017",
+      "name": "Subscriber 17",
+      "tariff": "basic",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 184,
+          "kind": "data",
+          "amount": 359,
+          "roaming": false
+        },
+        {
+          "record_id": 191,
+          "kind": "sms",
+          "amount": 6,
+          "roaming": false
+        },
+        {
+          "record_id": 185,
+          "kind": "data",
+          "amount": 597,
+          "roaming": false
+        },
+        {
+          "record_id": 186,
+          "kind": "data",
+          "amount": 2523,
+          "roaming": false
+        },
+        {
+          "record_id": 183,
+          "kind": "data",
+          "amount": 113,
+          "roaming": false
+        },
+        {
+          "record_id": 190,
+          "kind": "voice",
+          "amount": 16,
+          "roaming": false
+        },
+        {
+          "record_id": 187,
+          "kind": "data",
+          "amount": 163,
+          "roaming": false
+        },
+        {
+          "record_id": 189,
+          "kind": "voice",
+          "amount": 41,
+          "roaming": false
+        },
+        {
+          "record_id": 192,
+          "kind": "sms",
+          "amount": 47,
+          "roaming": false
+        },
+        {
+          "record_id": 188,
+          "kind": "voice",
+          "amount": 33,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 15.24,
+      "balance": 7.64
+    },
+    {
+      "subscriber_id": "S018",
+      "name": "Subscriber 18",
+      "tariff": "plus",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 194,
+          "kind": "data",
+          "amount": 1146,
+          "roaming": false
+        },
+        {
+          "record_id": 204,
+          "kind": "sms",
+          "amount": 33,
+          "roaming": false
+        },
+        {
+          "record_id": 203,
+          "kind": "sms",
+          "amount": 13,
+          "roaming": false
+        },
+        {
+          "record_id": 195,
+          "kind": "data",
+          "amount": 4821,
+          "roaming": false
+        },
+        {
+          "record_id": 200,
+          "kind": "voice",
+          "amount": 7,
+          "roaming": false
+        },
+        {
+          "record_id": 199,
+          "kind": "voice",
+          "amount": 90,
+          "roaming": false
+        },
+        {
+          "record_id": 201,
+          "kind": "voice",
+          "amount": 115,
+          "roaming": false
+        },
+        {
+          "record_id": 197,
+          "kind": "data",
+          "amount": 5474,
+          "roaming": false
+        },
+        {
+          "record_id": 196,
+          "kind": "data",
+          "amount": 1099,
+          "roaming": false
+        },
+        {
+          "record_id": 202,
+          "kind": "sms",
+          "amount": 39,
+          "roaming": false
+        },
+        {
+          "record_id": 198,
+          "kind": "voice",
+          "amount": 63,
+          "roaming": false
+        },
+        {
+          "record_id": 205,
+          "kind": "sms",
+          "amount": 35,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 26.2,
+      "balance": 12.18
+    },
+    {
+      "subscriber_id": "S019",
+      "name": "Subscriber 19",
+      "tariff": "lite",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 210,
+          "kind": "data",
+          "amount": 431,
+          "roaming": false
+        },
+        {
+          "record_id": 211,
+          "kind": "data",
+          "amount": 24,
+          "roaming": false
+        },
+        {
+          "record_id": 207,
+          "kind": "data",
+          "amount": 904,
+          "roaming": false
+        },
+        {
+          "record_id": 215,
+          "kind": "sms",
+          "amount": 2,
+          "roaming": false
+        },
+        {
+          "record_id": 209,
+          "kind": "data",
+          "amount": 47,
+          "roaming": false
+        },
+        {
+          "record_id": 214,
+          "kind": "voice",
+          "amount": 14,
+          "roaming": false
+        },
+        {
+          "record_id": 213,
+          "kind": "voice",
+          "amount": 1,
+          "roaming": false
+        },
+        {
+          "record_id": 208,
+          "kind": "data",
+          "amount": 1,
+          "roaming": false
+        },
+        {
+          "record_id": 212,
+          "kind": "voice",
+          "amount": 15,
+          "roaming": false
+        },
+        {
+          "record_id": 216,
+          "kind": "sms",
+          "amount": 3,
+          "roaming": false
+        },
+        {
+          "record_id": 218,
+          "kind": "sms",
+          "amount": 2,
+          "roaming": false
+        },
+        {
+          "record_id": 217,
+          "kind": "sms",
+          "amount": 16,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 9.3,
+      "balance": 0.73
+    },
+    {
+      "subscriber_id": "S020",
+      "name": "Subscriber 20",
+      "tariff": "lite",
+      "month": "2026-11",
+      "records": [
+        {
+          "record_id": 220,
+          "kind": "data",
+          "amount": 796,
+          "roaming": false
+        },
+        {
+          "record_id": 232,
+          "kind": "sms",
+          "amount": 10,
+          "roaming": false
+        },
+        {
+          "record_id": 230,
+          "kind": "voice",
+          "amount": 9,
+          "roaming": false
+        },
+        {
+          "record_id": 229,
+          "kind": "voice",
+          "amount": 16,
+          "roaming": false
+        },
+        {
+          "record_id": 224,
+          "kind": "data",
+          "amount": 222,
+          "roaming": false
+        },
+        {
+          "record_id": 233,
+          "kind": "sms",
+          "amount": 10,
+          "roaming": false
+        },
+        {
+          "record_id": 226,
+          "kind": "voice",
+          "amount": 9,
+          "roaming": false
+        },
+        {
+          "record_id": 225,
+          "kind": "data",
+          "amount": 188,
+          "roaming": false
+        },
+        {
+          "record_id": 234,
+          "kind": "sms",
+          "amount": 3,
+          "roaming": true
+        },
+        {
+          "record_id": 231,
+          "kind": "sms",
+          "amount": 3,
+          "roaming": false
+        },
+        {
+          "record_id": 222,
+          "kind": "data",
+          "amount": 125,
+          "roaming": false
+        },
+        {
+          "record_id": 227,
+          "kind": "voice",
+          "amount": 6,
+          "roaming": false
+        },
+        {
+          "record_id": 221,
+          "kind": "data",
+          "amount": 776,
+          "roaming": false
+        },
+        {
+          "record_id": 223,
+          "kind": "data",
+          "amount": 660,
+          "roaming": false
+        },
+        {
+          "record_id": 228,
+          "kind": "voice",
+          "amount": 10,
+          "roaming": false
+        }
+      ],
+      "billed_amount": 12.2,
+      "balance": 26.92
+    }
+  ]
+}
