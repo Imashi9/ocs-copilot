@@ -6,7 +6,7 @@ An AI assistant that answers "why is my bill this high?" by pulling a subscriber
 
 ## Problem
 
-Billing complaints end up with level-2 support, where someone manually checks usage records (CDRs), the tariff and the balance. It is slow and repetitive. Imashi ran a live OCS at Dialog, so she knows the domain. All data in this project is **synthetic**; nothing comes from Dialog.
+Billing complaints end up with level-2 support, where someone manually checks usage records (CDRs), the tariff and the balance. It is slow and repetitive. I worked in a live OCS, so I know the domain. All data in this project is **synthetic**; nothing comes from a real system.
 
 ## Design rule
 
