@@ -4,6 +4,6 @@ An AI assistant that answers "why is my bill this high?" by pulling usage and ta
 
 **Design rule:** Claude never does the money math or holds the data. Deterministic Python does the rating and lookup; Claude picks tools and explains results.
 
-All data is synthetic. Nothing comes from Dialog or any real system.
+All data is synthetic. Nothing comes from any real system.
 
 _Work in progress. See [BRIEF.md](BRIEF.md) for the full plan._
